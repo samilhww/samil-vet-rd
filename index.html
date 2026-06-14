@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Samil Vet RD - Cuidado veterinario profesional">
+    <title>Samil Vet RD - Clínica Veterinaria</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">🐾 Samil Vet RD</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#equipo">Equipo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#estadisticas">Logros</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#testimonios">Testimonios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                    <li class="nav-item">
+                        <button id="themeToggle" class="btn btn-outline-light ms-2"><i class="fas fa-moon"></i></button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section id="inicio" class="hero">
+        <div class="container h-100 d-flex align-items-center">
+            <div class="row w-100">
+                <div class="col-lg-6">
+                    <h1 class="display-3 fw-bold">🐾 Samil Vet RD</h1>
+                    <p class="lead">Cuidado veterinario profesional y amoroso para tus mascotas.</p>
+                    <a href="#contacto" class="btn btn-warning btn-lg">Agenda tu Cita Ahora</a>
+                </div>
+            </div>
+        </div>
+        <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee" alt="Banner" class="hero-img">
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Nuestros Servicios</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 shadow service-card">
+                        <img src="https://purina.com.do/sites/default/files/2022-10/purina-consulta-veterinaria-para-mascotas-lo-que-debes-saber.jpg" class="card-img-top" alt="Consulta">
+                        <div class="card-body text-center">
+                            <i class="fas fa-stethoscope fa-3x text-success mb-3"></i>
+                            <h5>Consulta General</h5>
+                            <p>Exámenes, vacunas y chequeos preventivos.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 shadow service-card">
+                        <img src="https://holavet.com.ar/wp-content/uploads/2022/04/close-up-on-veterinarian-taking-care-of-pet-1.webp" class="card-img-top" alt="Cirugías">
+                        <div class="card-body text-center">
+                            <i class="fas fa-syringe fa-3x text-danger mb-3"></i>
+                            <h5>Cirugías</h5>
+                            <p>Procedimientos quirúrgicos avanzados.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 shadow service-card">
+                        <img src="https://neozoo.com.ar/wp-content/uploads/2023/06/Iconos-e-imagenes-09.png" class="card-img-top" alt="Peluquería">
+                        <div class="card-body text-center">
+                            <i class="fas fa-cut fa-3x text-info mb-3"></i>
+                            <h5>Peluquería Canina</h5>
+                            <p>Baños, cortes y grooming profesional.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Equipo -->
+    <section id="equipo" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Nuestro Equipo</h2>
+            <div class="row g-4">
+                <!-- Tu perfil con imagen -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="team-card text-center p-4">
+                        <img src="https://i.pinimg.com/736x/52/83/72/528372aa7b3be18641ddd55012e984f8.jpg" class="rounded-circle mb-3" alt="Samil Luna" width="140" height="140">
+                        <h5>Samil Luna</h5>
+                        <p class="text-muted">Fundador & Veterinario</p>
+                        <p>Especialista en atención general y proyectos digitales para clínicas.</p>
+                    </div>
+                </div>
+                <!-- Los otros 3 sin imagen -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="team-card text-center p-4">
+                        <h5>Dra. Ana López</h5>
+                        <p class="text-muted">Medicina Interna</p>
+                        <p>Diagnóstico y tratamiento de enfermedades crónicas.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="team-card text-center p-4">
+                        <h5>Dr. Carlos Méndez</h5>
+                        <p class="text-muted">Cirujano Veterinario</p>
+                        <p>Cirugías complejas y emergencias.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="team-card text-center p-4">
+                        <h5>Dra. Laura Gómez</h5>
+                        <p class="text-muted">Grooming & Bienestar</p>
+                        <p>Cuidado estético y nutrición animal.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Estadísticas -->
+    <section id="estadisticas" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Nuestros Logros</h2>
+            <div class="row text-center">
+                <div class="col-md-3 col-6 mb-4">
+                    <h3 class="counter display-4 fw-bold" data-target="1250">0</h3>
+                    <p>Mascotas Atendidas</p>
+                </div>
+                <div class="col-md-3 col-6 mb-4">
+                    <h3 class="counter display-4 fw-bold" data-target="8">0</h3>
+                    <p>Años de Experiencia</p>
+                </div>
+                <div class="col-md-3 col-6 mb-4">
+                    <h3 class="counter display-4 fw-bold" data-target="320">0</h3>
+                    <p>Cirugías Exitosas</p>
+                </div>
+                <div class="col-md-3 col-6 mb-4">
+                    <h3 class="counter display-4 fw-bold" data-target="98">0</h3>
+                    <p>% Satisfacción</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios -->
+    <section id="testimonios" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Lo que dicen nuestros clientes</h2>
+            <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner"></div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-5">
+                    <h2>Contáctanos</h2>
+                    <p><i class="fas fa-phone fa-2x text-success"></i> <span class="fs-3">829-804-2993</span></p>
+                    <a href="https://wa.me/18298042993" target="_blank" class="btn btn-success btn-lg">
+                        <i class="fab fa-whatsapp"></i> Hablar por WhatsApp
+                    </a>
+                </div>
+                <div class="col-lg-7">
+                    <form id="contactForm">
+                        <div class="mb-3">
+                            <label for="nombre" class="form-label">Nombre</label>
+                            <input type="text" class="form-control" id="nombre" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="mensaje" class="form-label">Mensaje</label>
+                            <textarea class="form-control" id="mensaje" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-lg">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>🐾 Samil Vet RD</h5>
+                    <p>Santo Domingo, República Dominicana</p>
+                    <p>Horario: L-V 8:00 AM - 6:00 PM | Sáb 9:00 AM - 2:00 PM</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="me-3"><i class="fab fa-facebook fa-2x"></i></a>
+                    <a href="#" class="me-3"><i class="fab fa-instagram fa-2x"></i></a>
+                    <a href="#" class="me-3"><i class="fab fa-twitter fa-2x"></i></a>
+                    <a href="#" class="me-3"><i class="fab fa-linkedin fa-2x"></i></a>
+                    <a href="#" class="me-3"><i class="fab fa-youtube fa-2x"></i></a>
+                </div>
+            </div>
+            <p class="text-center mt-4">&copy; 2026 Samil Vet RD. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Botón Volver Arriba -->
+    <button id="backToTop" class="btn btn-primary rounded-circle position-fixed bottom-0 end-0 m-4">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Modal -->
+    <div class="modal fade" id="successModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">✅ Mensaje Enviado</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Gracias por contactarnos ❤️. Te responderemos pronto.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

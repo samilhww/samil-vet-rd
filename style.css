@@ -1,0 +1,225 @@
+:root {
+    --primary: #2C3E50;
+    --secondary: #18BC9C;
+    --accent: #F39C12;
+    --bg: #ffffff;
+    --text: #333333;
+    --card-bg: #ffffff;
+    --stats-bg: #f8f9fa;
+    --muted: #6c757d;
+    --team-subtitle: #555555;
+}
+
+[data-theme="dark"] {
+    --bg: #1a1a1a;
+    --text: #e0e0e0;
+    --card-bg: #2d2d2d;
+    --stats-bg: #252525;
+    --muted: #a8a8a8;
+    --team-subtitle: #b8b8b8;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, Arial, sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    transition: all 0.4s ease;
+    line-height: 1.6;
+}
+
+.navbar {
+    background-color: var(--primary) !important;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(10px);
+}
+
+.navbar-brand {
+    font-size: 1.65rem;
+}
+
+/* ===================== HERO ===================== */
+.hero {
+    position: relative;
+    height: 100vh;
+    background: linear-gradient(rgba(44, 62, 80, 0.75), rgba(44, 62, 80, 0.75));
+    color: white;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+.hero-img {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    filter: brightness(0.8);
+}
+
+/* ===================== CARDS ===================== */
+.service-card, .team-card {
+    background-color: var(--card-bg);
+    color: var(--text);
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    height: 100%;
+    overflow: hidden;
+}
+
+.service-card:hover, .team-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* ===================== EQUIPO ===================== */
+.team-card h5 {
+    color: var(--text);
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.team-card .text-muted {
+    color: var(--team-subtitle) !important;
+    font-size: 0.98rem;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+.team-card img {
+    border: 4px solid var(--secondary);
+    transition: all 0.3s;
+}
+
+.team-card:hover img {
+    border-color: var(--accent);
+    transform: scale(1.05);
+}
+
+/* ===================== ESTADÍSTICAS ===================== */
+#estadisticas {
+    background-color: var(--stats-bg) !important;
+}
+
+.counter {
+    color: var(--secondary);
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+/* ===================== TESTIMONIOS ===================== */
+#testimonios {
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+[data-theme="dark"] #testimonios {
+    background: linear-gradient(135deg, #1f2937 0%, #111827 100%);
+}
+
+.testimonial-card {
+    background-color: var(--card-bg);
+    border-radius: 16px;
+    padding: 28px 24px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    transition: all 0.4s ease;
+    height: 100%;
+    position: relative;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 45px rgba(24, 188, 156, 0.2);
+}
+
+.testimonial-card::before {
+    content: '“';
+    font-size: 6rem;
+    position: absolute;
+    top: -25px;
+    left: 25px;
+    opacity: 0.08;
+    color: var(--secondary);
+    font-family: Georgia, serif;
+    line-height: 1;
+}
+
+.testimonial-card p {
+    font-style: italic;
+    font-size: 1.05rem;
+    margin-bottom: 18px;
+}
+
+.client-name {
+    font-weight: 600;
+    color: var(--secondary);
+}
+
+.rating {
+    color: var(--accent);
+    font-size: 1.3rem;
+}
+
+/* ===================== CARRUSEL FLECHAS - CORREGIDO ===================== */
+.carousel-control-prev,
+.carousel-control-next {
+    width: 50px;
+    height: 50px;
+    background-color: rgba(44, 62, 80, 0.75);
+    border-radius: 50%;
+    top: 45%;
+    opacity: 0.9;
+    transition: all 0.3s;
+}
+
+.carousel-control-prev:hover,
+.carousel-control-next:hover {
+    background-color: var(--primary);
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    width: 28px;
+    height: 28px;
+    background-size: 100%;
+    filter: brightness(0) invert(1);   /* Blanco en modo claro */
+}
+
+[data-theme="dark"] .carousel-control-prev-icon,
+[data-theme="dark"] .carousel-control-next-icon {
+    filter: none;   /* En oscuro se ven bien naturalmente */
+}
+
+/* ===================== VOLVER ARRIBA ===================== */
+#backToTop {
+    width: 58px;
+    height: 58px;
+    display: none;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+    transition: all 0.3s ease;
+}
+
+#backToTop:hover {
+    background-color: var(--secondary);
+    transform: scale(1.1);
+}
+
+/* ===================== RESPONSIVE ===================== */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.7rem;
+    }
+    .team-card {
+        margin-bottom: 20px;
+    }
+}
+
+/* ===================== DARK MODE GENERAL ===================== */
+[data-theme="dark"] .card,
+[data-theme="dark"] .team-card,
+[data-theme="dark"] .testimonial-card {
+    border: 1px solid #444;
+}
